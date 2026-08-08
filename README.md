@@ -1,6 +1,14 @@
-# Hi, I'm Alan Jose 👋
+<h1 align="center">Hi, I'm Alan Jose 👋</h1>
 
-### DevOps & Cloud Engineer | Cloud Infrastructure | Automation | CI/CD
+<h3 align="center">
+DevOps & Cloud Engineer | Cloud Infrastructure | Automation | CI/CD
+</h3>
+
+<p align="center">
+  <a href="https://github.com/AlanJose2712">
+    <img src="https://img.shields.io/badge/GitHub-AlanJose2712-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 I'm a Computer Science graduate focused on **DevOps and Cloud Engineering**. I'm building practical experience in cloud infrastructure, automation, containerization, and CI/CD.
 
