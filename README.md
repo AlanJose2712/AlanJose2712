@@ -1,28 +1,21 @@
 # Hi, I'm Alan Jose 👋
 
-### DevOps & Cloud Engineer | Cloud Infrastructure | Automation | CI/CD
+### DevOps & Cloud Engineer (Fresher) | AWS | Kubernetes | CI/CD
 
-I'm a Computer Science graduate focused on DevOps and Cloud Engineering.
-I enjoy building, automating, and deploying applications using modern cloud
-and DevOps technologies.
+Computer Science graduate (B.Tech, 2026) with hands-on DevOps experience from my internship at Zoople Technologies. I build and deploy real applications with **Docker, Jenkins, Kubernetes, Argo CD and AWS EKS**, and I'm looking for a DevOps / Cloud Engineer role in Kochi / Ernakulam (available from January).
 
-### About Me
+### 🚀 Featured Projects
 
-- ☁️ Interested in Cloud Infrastructure and DevOps
-- 🐧 Working with Linux and automation
-- 🐳 Building and deploying applications with Docker and Kubernetes
-- 🔄 Building CI/CD workflows using Jenkins and Argo CD
-- 🏗️ Managing infrastructure using Terraform and Ansible
-- 🌱 Continuously learning through hands-on projects
+| Project | What it shows | Stack |
+|---------|---------------|-------|
+| [**SeClock**](https://github.com/AlanJose2712/seclock) | DevSecOps pipeline: tests → SonarQube quality gate → ECR → GitOps deploy to EKS | Jenkins, Docker, SonarQube, ECR, EKS, Argo CD |
+| [**NutriFlow**](https://github.com/AlanJose2712/nutriflow) | Full-stack app containerised and deployed to Kubernetes with Jenkins | React, Node.js, Docker, Jenkins, Kubernetes |
+| [**Prometheus & Grafana Monitoring**](https://github.com/AlanJose2712/prometheus-grafana-monitoring) | Multi-VM monitoring on AWS EC2 | Prometheus, Grafana, Node Exporter, Docker Compose |
+| [**EKS Ingress + Route 53**](https://github.com/AlanJose2712/eks-ingress-route53-demo) | Exposing an app on EKS through an ALB Ingress and Route 53 | EKS, AWS Load Balancer Controller, Route 53 |
 
-### Projects
+### 🌱 Currently
 
-- 🚀 CI/CD deployment using Jenkins, Docker and Kubernetes
-- ☁️ AWS infrastructure automation using Terraform
-- ⚙️ Configuration management and automation using Ansible
-- 🔄 GitOps deployment using Argo CD
-- 🔍 Code quality analysis using SonarQube
-- 💻 AI-powered Resume Screening System
+Building a modular Terraform setup (VPC + EKS with remote state) and deepening my Kubernetes knowledge.
 
 ### Languages & Tools
 
