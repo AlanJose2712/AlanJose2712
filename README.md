@@ -9,7 +9,7 @@ Computer Science graduate (B.Tech, 2026) with hands-on DevOps experience from my
 | Project | What it shows | Stack |
 |---------|---------------|-------|
 | [**SeClock**](https://github.com/AlanJose2712/seclock) | DevSecOps pipeline: tests → SonarQube quality gate → ECR → GitOps deploy to EKS | Jenkins, Docker, SonarQube, ECR, EKS, Argo CD |
-| [**NutriFlow**](https://github.com/AlanJose2712/nutriflow) | Full-stack app containerised and deployed to Kubernetes with Jenkins | React, Node.js, Docker, Jenkins, Kubernetes |
+| [**NutriFlow**](https://github.com/AlanJose2712/nutriflow-project) | Full-stack app with a DevSecOps pipeline (SonarQube, Trivy scans), ECR images and GitOps deploy to EKS | Jenkins, SonarQube, Trivy, Docker, ECR, EKS, Argo CD |
 | [**Prometheus & Grafana Monitoring**](https://github.com/AlanJose2712/prometheus-grafana-monitoring) | Multi-VM monitoring on AWS EC2 | Prometheus, Grafana, Node Exporter, Docker Compose |
 | [**EKS Ingress + Route 53**](https://github.com/AlanJose2712/eks-ingress-route53-demo) | Exposing an app on EKS through an ALB Ingress and Route 53 | EKS, AWS Load Balancer Controller, Route 53 |
 
